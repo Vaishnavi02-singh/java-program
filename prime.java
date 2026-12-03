@@ -5,7 +5,8 @@ class prime
 	{
 		Scanner s1=new Scanner(System.in);
 		int n=s1.nextInt();
-		if(n%n==0)
+		int x=1;
+		if()
 		{
 			System.out.println("prime");
 		}

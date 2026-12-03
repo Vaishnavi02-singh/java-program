@@ -9,7 +9,7 @@ class guess
 
 		while(true)
 		{
-										int x=s.nextInt();
+			int x=s.nextInt();
 
 if(a==x)
 {
