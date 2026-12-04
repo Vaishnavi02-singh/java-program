@@ -6,18 +6,23 @@ class palin
 		Scanner s1=new Scanner(System.in);
 		{
 			int n=s1.nextInt();
+			int temp=n;
 			int rev=0;
 			while(n>0)
 			{
 				int last=n%10;
 				rev=rev*10+last;
-				if(n==rev)
-			{
-					System.out.println("rev no is"+rev);
-			}
-			
 				n=n/10;
 			}
+				if(temp==rev)
+			{
+				System.out.println("no is palindrome");
+			}
+			else
+			{
+				System.out.println("no  is not palindrome");
+			}
+			
 			
 		}
 	}
