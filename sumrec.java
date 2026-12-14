@@ -7,11 +7,10 @@ class sumrec
 		{
 			return ;
 		}
-						System.out.println(n);
+				System.out.println(n);
 
-										printnum(n-1);
-
-	}
+				printnum(n-1);
+		}
 	
 	public static void main(String args[])
 	{

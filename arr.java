@@ -9,14 +9,16 @@ class arr
 		int sum=0;
 		int pro=1;
 		int max=0;
+		int min=0;
 		
 		for(int i=0;i<arr.length;i++)
 		{
 			arr[i]=s1.nextInt();
 			sum=sum+arr[i];
 			pro=pro*arr[i];
-			
 			max=arr[i];
+			min=arr[i];
+
 		}
 		for(int i=0;i<arr.length;i++)
 		{
@@ -25,10 +27,17 @@ class arr
 			{
 				max=arr[i];
 			}
+			if(arr[i]<min)
+			{
+				min=arr[i];
+			}
+			
 		}
 					System.out.println("sum is = "+sum);
 					System.out.println("product is = "+pro);
 					System.out.println(max);
+					System.out.pritnln(min);
+					
 
 
 	}

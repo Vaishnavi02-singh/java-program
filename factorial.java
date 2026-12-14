@@ -8,8 +8,6 @@ class factorial
 		int fact=1;
 		for(int i=1;i<=n;i++)
 		{
-			System.out.println(n);
-			System.out.println(i);
 			fact=fact*i;
 			
 		}

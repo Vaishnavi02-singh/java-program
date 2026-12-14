@@ -5,7 +5,6 @@ class pattern7
 	{
 		Scanner s1=new Scanner(System.in);
 		int n=s1.nextInt();
-		int m=s1.nextInt();
 		for(int i=1;i<=n;i++)
 		{
 			for(int s=1;s<=i-1;s++)

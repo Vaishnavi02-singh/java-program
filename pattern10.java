@@ -14,5 +14,6 @@ class pattern10
 				}
 				System.out.println();
 			}
-			}
+		
+		}
 }
